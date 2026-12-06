@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Token Radar</h1>
+    <p class="tag">Every pre-token protocol, ranked by what its token would be worth if its record stayed as it is.</p>
+  </div>
+  <dl class="meta" id="meta"></dl>
+</header>
+<nav class="tabs" id="tabs" aria-label="Views">
+  <button data-tab="board" class="on" type="button">Board</button>
+  <button data-tab="live" type="button">Live tokens</button>
+  <button data-tab="setaside" type="button">Set aside</button>
+  <button data-tab="model" type="button">Model</button>
+</nav>
+<section class="toolbar" id="toolbar">
+  <label class="search">Search <input id="q" type="search" placeholder="protocol name or slug" autocomplete="off"></label>
+  <label>Category <select id="cat"><option value="">All categories</option></select></label>
+  <label>Chain <select id="chain"><option value="">All chains</option></select></label>
+  <label class="check"><input id="watch" type="checkbox"> Watchlist only</label>
+  <span class="count" id="count" aria-live="polite"></span>
+</section>
+<main id="main"></main>
+<aside id="detail" class="detail" hidden></aside>
+<footer class="foot">
+  <p id="src"></p>
+  <p>Implied value is this radar's own claim from the snapshot's figures — TVL, seven-day growth, age with no token, category and chain reach. It is not a prediction that a token is issued, or when. A protocol is called pre-token only because its DefiLlama record carries no token; the record is not proof it has none.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
